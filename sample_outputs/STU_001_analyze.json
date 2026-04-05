@@ -1,0 +1,11 @@
+{
+  "student_id": "STU_001",
+  "total_sessions": 1,
+  "performance_trend": "insufficient data",
+  "chapter_scores": {},
+  "weak_chapters": [],
+  "medium_chapters": [],
+  "strong_chapters": [],
+  "total_questions_skipped": 0,
+  "overtime_sessions": 0
+}
